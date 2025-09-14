@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Contacto</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <img src="resources/Logo.svg" alt="icono contacto" class="icon">
+
+
+    <h1>¿Interesado en nuestros precios de negocio?</h1>
+    <p>Completa el formulario para ver detalles y nos pondremos en contacto lo antes posible.</p>
+
+
+    <form class="form-box">
+      <div class="row">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo de la empresa" required>
+      </div>
+
+      <div class="row">
+        <select>
+          <option selected disabled>Tamaño de la empresa</option>
+          <option>1-10 empleados</option>
+          <option>50-100 empleados</option>
+          <option>Más de 100 empleados</option>
+        </select>
+
+        <select>
+          <option selected disabled>Asunto</option>
+          <option>Landing Pages</option>
+          <option>Consultoría</option>
+        </select>
+      </div>
+
+      <textarea placeholder="Mensaje"></textarea>
+
+      <button type="submit">Contactar ventas</button>
+    </form>
+  </div>
+</body>
+</html>
